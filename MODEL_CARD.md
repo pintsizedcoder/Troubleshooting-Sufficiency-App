@@ -120,4 +120,4 @@ The app loads a fitted model and serves predictions through Gradio on a CPU. Dep
 
 ## Model Card Contact
 
-For course questions about this model, contact the project team through ARI 510.
+For questions about this model, contact codebug@umich.edu or Group 8 in ARI 510/410
