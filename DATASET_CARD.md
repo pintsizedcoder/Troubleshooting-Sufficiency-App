@@ -126,4 +126,4 @@ The metric is binary F1 for **insufficient information**. Predictions were match
 
 ## Dataset Card Contact
 
-For course questions about this dataset, contact the project team through ARI 510.
+For questions about this dataset, contact codebug@umich.edu or group 8 in ARI 510/410
