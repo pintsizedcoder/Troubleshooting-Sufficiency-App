@@ -57,6 +57,10 @@ print(label, score)
 
 We trained the model on **64 labeled questions** and verified that it reproduced Turrell Taylor’s submitted predictions on **all 50 held-out test questions**. The app loads the fitted model from `run5.joblib` at startup.
 
+### Deployed prediction time
+
+One warm Cloud Run prediction for the built-in Outlook example took approximately **0.45 seconds** from submitting the question to observing the result in the browser. This single measurement includes the browser and network round trip and excludes initial page load.
+
 ### Model comparison
 
 | Candidate | Full-test F1 for insufficient information | What it needs to run |
