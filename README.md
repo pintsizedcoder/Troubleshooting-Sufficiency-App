@@ -1,5 +1,9 @@
 # Troubleshooting Sufficiency App
+## GitHub Repository Links
 
+Public: https://github.com/pintsizedcoder/Troubleshooting-Sufficiency-App/edit/main/README.md
+
+Private (Contains Dataset): https://github.com/pintsizedcoder/Troubleshooting-Sufficiency-App-PRIVATE/new/main?filename=README.md
 ## Introduction
 
 Does this tech support question give us enough information to start troubleshooting? The app predicts whether a support person has enough detail to begin helping or would need to ask a follow-up question first.
